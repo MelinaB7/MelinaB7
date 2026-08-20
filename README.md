@@ -1,16 +1,19 @@
-## Hi there 👋
+# ¡Hola! Soy Melina Borroni 👋
 
-<!--
-**MelinaB7/MelinaB7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrolladora Web orientada al Frontend. Me apasiona crear interfaces interactivas, funcionales y enfocadas en la experiencia de usuario.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías y Herramientas
+- **Frontend:** JavaScript (ES6+), React, HTML5, CSS3
+- **Estilos y Frameworks UI:** Bootstrap, Tailwind  
+- **Backend & Base de Datos:** Node.js, MongoDB , SQL , Firebase
+- **Control de Versiones & Entorno:** Postman, Vite, Git, GitHub, macOS, Terminal
+
+---
+
+### 📬 Conectemos
+- **LinkedIn:** linkedin.com/in/melina-borroni/
+- **Email:** borronimelina@gmail.com
+
+
